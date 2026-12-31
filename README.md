@@ -2,7 +2,7 @@
 
 Describe the math problems you want and get a multiple-choice quiz with worked solutions.
 
-**Try it: https://aryansharma238.github.io/math-problem-generator/**
+**Try it: https://aryansharma238.github.io/Math-Problem-Generator/**
 
 ![Math Problem Generator](docs/screenshot.png)
 
